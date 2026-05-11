@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.name {
+    background-color: #F5F5F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 101px;
+}
+
+.tools {
+    position: absolute;
+    right: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.tools img {
+    width: 30px;
+    height: 28.132734298706055px;
+    cursor: pointer;
+}
+
+.menu {
+    background-color: #121212;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    align-items: center;
+    flex-direction: row;
+}
+
+nav {
+    display: flex;
+    gap: 50px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.header-contacts {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.header-contacts a {
+    color: #FFFFFF;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.advert {
+    width: 100%;
+    height: 850px;
+    background-image: url('./images/d45ec4a5355a700f7b139f7d9f07a43542ccf4a8.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.advert h1 {
+    font-size: 48px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: #121212;
+    margin-top: 500px;
+}
+
+.advert span {
+    color: #2B13B5;
+}
+
+.advert button {
+    background-color: #2B13B5;
+    color: #F0F0F0;
+    border: none;
+    width: 249px;
+    height: 76px;
+    top: 807px;
+    left: 705px;
+    opacity: 1;
+    border-radius: 35px;
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+.card {
+    width: 310px;
+    height: 487px;
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card img {
+    width: 310px;
+    height: 310px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 40px;
+    width: 100%;
+}
+
+.main-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.menu-grid {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin: 0 40px;
+    margin-top: 50px;
+    color: #121212;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.active {
+    color: #2B13B5;
+    text-decoration: underline;
+}
+
+footer {
+    height: 175px;
+    background-color: #121212;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    color: #FFFFFF;
+}
